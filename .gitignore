@@ -1,0 +1,45 @@
+# phpstorm project files
+.idea
+
+# visual studio code project files
+.vscode
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# Mac
+.DS_Store
+
+# composer
+/vendor
+composer.phar
+
+# Yii
+/runtime/*
+!/runtime/.gitignore
+/web/assets/*
+!/web/assets/.gitignore
+
+# local config (если будет db-local.php и т.п.)
+/config/db-local.php
+.env
+.env.*
+
+# phpunit
+phpunit.phar
+/phpunit.xml
+
+# tests
+tests/_output/*
+tests/_support/_generated
+
+# vagrant
+/.vagrant
